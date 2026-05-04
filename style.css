@@ -1,0 +1,112 @@
+/*Base*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*Style globale*/
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+}
+
+h1,h2,h3 {
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+/*Style pour le header*/
+header {
+    background: #020617;
+    padding: 20px;
+    color: #e2e8f0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    color: #94a3b8
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #38bdf8;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/*Section*/
+section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    border-left: 4px solid #38bdf8;
+    padding: 10px;
+}
+
+/*about*/
+.about p {
+    line-height: 1.6;
+}
+
+/*skill*/
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background: #1e293b;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+/*project*/
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.project h3 {
+    margin-bottom: 10px;
+}
+
+/*contact*/
+.contact p {
+    margin: 10px 0;
+}
+
+/*footer*/
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    margin-top: 30px;
+}
+
+/*Responsive Mobile*/
+@media(max-width: 728px) {
+    header h1 {
+        font-size: 22px;
+    }
+}
