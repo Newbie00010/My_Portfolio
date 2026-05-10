@@ -19,6 +19,9 @@ h1,h2,h3 {
 
 /*Style pour le header*/
 header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
     background: #020617;
     padding: 20px;
     color: #e2e8f0;
@@ -74,6 +77,12 @@ section h2 {
     border-radius: 8px;
 }
 
+.python:hover { background: #b8cc00; border-color: transparent;}
+.css:hover { background: #0088cc; border-color: transparent; }
+.net:hover { background: #25D366; border-color: transparent; }
+.html:hover { background: #ea4335; border-color: transparent; }
+
+
 /*project*/
 .projects {
     display: grid;
@@ -87,14 +96,102 @@ section h2 {
     border-radius: 10px;
 }
 
+.project img {
+    width: 400px;
+    height: 300Px;
+    margin-bottom: 10px;
+}
+
 .project h3 {
     margin-bottom: 10px;
 }
 
-/*contact*/
-.contact p {
-    margin: 10px 0;
+/*Formulaires*/
+
+/*
+.forms-cont {
+    background: #1e293b;
+    text-align: center;
+    padding: 10px 15px;
+    border-radius: 8px;
 }
+*/
+.forms {
+    padding: 10px 15px;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 40px auto;
+    background: #1e293b;
+    text-align: center;
+    margin-top: -10px;
+}
+
+.forms-cont #forms-h2 {
+    text-align: center;
+    padding: 10px 15px;
+    background: #1e293b;
+    border-radius: 8px;
+}
+
+#forms-h2 {
+    border-left: none;
+    max-width: 400px;
+    margin: 40px auto;
+    margin-bottom: -10px;
+    text-transform: none;
+}
+
+input {
+    margin-bottom: 5px;
+    padding: 20px;
+    text-align: center;
+    
+}
+
+button {
+    padding: 10px;
+    background-color: #38bdf8;
+    color : #e2e8f0;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*contact*/
+.contacts {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.contact {
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    background: #1e293b;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #e2e8f0;
+}
+
+.contact-icon {
+    height: 30px;
+    width: 30px;
+}
+
+.contact-icon svg {
+    fill: currentColor;
+}
+
+.telegram:hover { background: #0088cc; border-color: transparent; }
+.whatsapp:hover { background: #25D366; border-color: transparent; }
+.email:hover { background: #ea4335; border-color: transparent; }
 
 /*footer*/
 footer {
@@ -108,5 +205,15 @@ footer {
 @media(max-width: 728px) {
     header h1 {
         font-size: 22px;
+    }
+    .projects {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .project img {
+        width: 100%;
+        height: auto;
+        display: block;
     }
 }

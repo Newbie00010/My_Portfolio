@@ -10,20 +10,20 @@
     <body>
         <header>
             <h1>Anonymat-Dev</h1>
-            <p>Developpeur Junior | Reseau (Cisco CCNA)</p>
+            <p>Developpeur Full Stack | Reseau (Cisco CCNA)</p>
             <nav>
-                <a href="#about">À Propos</a>
+                <a href="#about">Apropos</a>
                 <a href="#skills">Competences</a>
                 <a href="#projects">Projets</a>
-                <a href="#contacts">Contact</a>
+                <a href="#forms" class="cta-btn">Me contacter</a>
             </nav>
         </header>
 
         <main>
             <section id="about" class="about">
-                <h2>À Propos</h2>
+                <h2>Apropos</h2>
                 <p>
-                    Je suis un developpeur Junior Passionné par le developpement web et la cybersecurite.
+                    Salut, je suis un developpeur Junior Passionné par le developpement web et la cybersecurite.
                     J'ai des competences en Python3, le HTML5, le CCS3 ainsi qu'une base solide en réseaux grace au CCNA 1.
                     Je cherche à developper mes competences et à travailler sur des projets concrets.
                 </p>
@@ -32,10 +32,10 @@
             <section id="skills">
                 <h2>Mes competences</h2>
                 <div class="skills">
-                    <div class="skill">PYTHON</div>
-                    <div class="skill">HTML5</div>
-                    <div class="skill">CSS3</div>
-                    <div class="skill">CCNA 1 (Réseaux)</div>
+                    <div class="skill python">PYTHON</div>
+                    <div class="skill html">HTML5</div>
+                    <div class="skill css">CSS3</div>
+                    <div class="skill net">BASE EN RÉSEAUX</div>
                 </div>
             </section>
 
@@ -43,36 +43,75 @@
                 <h2>Mes Projets</h2>
                 <div class="projects">
                     <div class="project">
-                        <h3>Super Converter PRO</h3>
-                        <p>Super Converter PRO est un bot telegram servant à compresser des vidéos en differentes résolutions, dans une courte laps de temps.
-                           Les Tecnologies utilisées sont : Python, FFmpeg, Aiogram, Sqlite3 
-                        </p>
+                        <figure>
+                            <img src="super_converter.jpg" alt="image de super converter Pro">
+                            <figcaption>
+                                <h3>Super Converter PRO</h3>
+                                <p>Super Converter PRO est un bot telegram servant à compresser des vidéos en differentes résolutions, dans une courte laps de temps.
+                                <br>Les Tecnologies utilisées sont : Python, FFmpeg, Aiogram, Sqlite3 
+                                </p>
+                            </figcaption>
+                        </figure>
                     </div>
 
                     <div class="project">
-                        <h3>Simulation Réseaux</h3>
-                        <p>Configuration de réseaux basique avec parquet tracer.
-                           Materiel utilisés: Switch, Routeur, Serveur, Cable Droit et croisée.
-                           Commande Configurées: Ssh, Telnet, Mot de passe Console & Admin, ip route.
-                        </p>
+                        <figure>
+                            <img src="simulation.jpg" alt="image de simulation d'un réseaux sur Parcket Tracer">
+                            <figcaption>
+                                <h3>Simulation Réseaux</h3>
+                                <p>Configuration de réseaux basique avec parquet tracer.
+                                <br>Materiel utilisés: Switch, Routeur, Serveur, Cable Droit et croisée.
+                                <br>Commande Configurées: Ssh, Telnet, Mot de passe Console & Admin, ip route.
+                                </p>
+                            </figcaption>
+                        </figure>
                     </div>
                 </div>
+            </section>
+
+            <section class="forms-cont" id="forms">
+                <h2 id="forms-h2">Pret à collaborer :</h2>
+                    <form class="forms">
+                        <input type="text" placeholder="Nom et Prenoms*" required>
+                        <input type="email" placeholder="Email*" required>
+                        <input type="tel" placeholder="Telephone*" required>
+                        <input type="text" placeholder="Message*" required>
+                        <button type="submit">ENVOYEZ</button>
+                    </form>
+
             </section>
 
             <section id="contacts">
                 <h2>Mes coordonnées</h2>
-                <div class="contact">
-                    <p>Email: millinava@gmail.com</p>
-                </div>
+                <div class="contacts">
+                    <a href="mailto:millimnava1090@gmail.com" alt="Mon adresse Email" class="contact email" target="_blank">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <span>Email</span>
+                    </a>
 
-                <div class="contact">
-                    <p>Numéro de Telephone : +228 98315410</p>
+                     <a href="https://wa.me/2289831541O" alt="Mon Numéro Whatsapp" class="contact whatsapp" target="_blank">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.19-.3a8.234 8.234 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.24-8.24zm4.96 6.03c-.27-.14-1.61-.8-1.86-.89-.25-.09-.43-.14-.61.14-.18.27-.68.89-.83 1.07-.15.18-.3.21-.57.07-.27-.14-1.13-.42-2.16-1.34-.8-.71-1.34-1.58-1.5-1.85-.15-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.02-.22-.53-.44-.46-.61-.47h-.52c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.28 0 1.35.98 2.66 1.12 2.84.14.18 1.93 2.94 4.67 4.13.65.28 1.16.45 1.56.57.66.21 1.25.18 1.73.11.53-.08 1.61-.66 1.84-1.29.23-.64.23-1.18.17-1.3-.07-.11-.25-.17-.52-.31z"/></svg>
+                        </div>
+                        <span>Whatsapp</span>
+                     </a>
+
+                     <a href="https://t.me/Gu_Feiyang" alt="Mon Contact Telegram" class="contact telegram" target="_blank">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.35-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.36-.49 1-.74 3.9-1.69 6.51-2.81 7.83-3.34 3.71-1.49 4.48-1.75 4.99-1.76.11 0 .36.03.52.16.13.11.17.26.19.37z"/></svg>
+                        </div>
+                        <span>Telegram</span>
+                     </a>
                 </div>
+               
+
             </section>
         </main>
 
         <footer>
-            <p>&copy; 2026 Anonymat-Dev | Developpeur Junior | Réseaux. Tous droits réservés.</p>
+            <p>&copy; 2026 Anonymat-Dev | Developpeur Junior - Réseaux. Tous droits réservés.</p>
         </footer>
     </body>
      
